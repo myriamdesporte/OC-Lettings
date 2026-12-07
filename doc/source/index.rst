@@ -6,6 +6,8 @@ Technical documentation for the **Orange County Lettings** website, a real estat
 | This documentation is intended for developers taking over the project.
 | It covers installation, code structure and functionality, usage, and deployment.
 
+*Testing automatic documentation updates*
+
 .. toctree::
    :maxdepth: 2
    :caption: Getting Started
